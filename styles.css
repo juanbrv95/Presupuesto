@@ -1,0 +1,54 @@
+:root {
+  --app-gradient-start: #1e3a5f;
+  --app-gradient-end: #2d5a87;
+  --app-surface: #f4f7fb;
+}
+
+.app-body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--app-surface) 0%, #e8eef5 100%);
+}
+
+.app-navbar {
+  background: linear-gradient(135deg, var(--app-gradient-start) 0%, var(--app-gradient-end) 100%) !important;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.form-control:focus {
+  border-color: #5b8fc7;
+  box-shadow: 0 0 0 0.2rem rgba(45, 90, 135, 0.15);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2d5a87 0%, #1e4a73 100%);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #356599 0%, #1e3a5f 100%);
+}
+
+.badge-ingreso {
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+
+.badge-egreso {
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+.saldo-positivo {
+  color: #d4edda !important;
+}
+
+.saldo-negativo {
+  color: #f8d7da !important;
+}
+
+.saldo-cero {
+  color: #fff !important;
+}
